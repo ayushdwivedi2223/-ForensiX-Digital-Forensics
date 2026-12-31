@@ -8,3 +8,14 @@ venv/
 
 # IDE
 .vscode/
+
+# Additional Python exclusions
+**/__pycache__/
+*.pyc
+**/venv/
+
+# Environment variables
+**/.env
+
+# IDE
+.vscode/
